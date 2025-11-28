@@ -7,6 +7,7 @@ VetPivot Resume Optimizer helps veterans translate military experience into clea
 - Go to the application @ https://vet-resume-builder.web.app.  
 - Enter one bullet at a time, using a variety of styles (short, long, leadership-focused, technical).  
 - Review the generated translation and copy it for your records if you like.  
+- **Try any military bullet or short action statement — the more variety, the better.**
 
 ## Discussion Categories  
 Please use the GitHub Discussions categories to organize your feedback:  
