@@ -4,7 +4,7 @@
 VetPivot Resume Optimizer helps veterans translate military experience into clear, civilian-friendly resume bullets. This guide explains how to start testing and how to provide feedback using GitHub Discussions.  
 
 ## How to Start Testing  
-- Go to the application and open the resume optimizer.  
+- Go to the application @ https://vet-resume-builder.web.app.  
 - Enter one bullet at a time, using a variety of styles (short, long, leadership-focused, technical).  
 - Review the generated translation and copy it for your records if you like.  
 
