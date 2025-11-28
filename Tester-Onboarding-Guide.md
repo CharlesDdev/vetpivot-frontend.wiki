@@ -31,3 +31,5 @@ Please **do not share personally identifiable information (PII)** or other sensi
 
 ## Support & Contact  
 If you have questions or need assistance, post in the General Chat category or contact the project maintainer directly via GitHub. Thank you for testing and helping improve the VetPivot Resume Optimizer.
+
+❤️ Thank you for helping improve a tool that will support Veterans everywhere.
